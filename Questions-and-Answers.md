@@ -1,100 +1,93 @@
-### <a name="safe"/> Is Lantern safe for me to use?
+### <a name="what"/> What is Lantern?
 
-Lantern takes great pains to ensure that users are safe, but there are cases we cannot protect against, so users need to be aware of how they can use Lantern safely. For users in censored regions itʼs extremely important that you only choose Lantern friends who you really trust. Your Internet traffic will run through those peers. If you add people who you donʼt trust, you run the risk of adding a user who could be monitoring you. So **only add Lantern friends that you really trust**. Beyond that, **Lantern will also send your traffic through peers up to four degrees away from you**, that is, friends of friends of friends of friends. We do this to build a more connected, scalable network, as users often don’t directly know anyone on the other side of the censorship divide. However, every additional link in the chain exposes you to a less and less trusted user (i.e. you trust your friends’ friends less than you trust your friends). Always keep in mind that **Lantern is a tool to provide access, it is not designed to prevent monitoring**.
+Lantern is a software application for desktop and mobile that gives access to blocked websites and apps.
 
-**Lantern is not an anonymity tool**. If you require that the sites you visit do not learn your IP address or physical location (they normally can, which may come as a surprise), or you cannot risk network monitors being able to determine what sites you visit, we recommend you use [Tor](https://www.torproject.org). Tor is great software, and we communicate with the Tor team frequently. Again, Lantern’s purpose is access. Tor’s purpose is anonymity.
+### <a name="unique"/> What makes Lantern Unique?
 
-One last point on safety: With any tool, including both Lantern and Tor, you should never post sensitive content to a web site that is hosted in a region where the government pursues people who post such content, especially if you live there. This is because a global network observer like the government can identify you as the user who uploaded that content and will be able to geolocate you.
+Lantern is unique because it uses a variety of techniques to stay unblocked in censored regions around the world, falling back to other approaches if some of those techniques are blocked. The developer team at Lantern is constantly adapting and revising those techniques depending on the blocking environment. User feedback are also integral parts of Lantern, with new releases incorporating suggestions and addressing concerns.
 
+### <a name="pro"/> What is Lantern Pro?
 
-**Lantern is not designed to be an anonymity tool.** If you require that the websites you visit do not learn your physical location (they normally can, which may come as a surprise!) or you cannot risk network monitors being able to determine what web sites you visit, we recommend you use [Tor](https://www.torproject.org). Tor is great software, and we communicate with the Tor team frequently. Lantern is much more focused on access whereas Tor’s goal is anonymity.
+Lantern Pro gives you all the features of our free version and more:
 
-One last point on safety: with any tool, including both Lantern and Tor, you should never post sensitive content to a web site that is hosted in your country if you live in a censoring region. The reason is simple: a global network observer, such as the government, will be able to identify you as the user who uploaded that content and will be able to geo-locate you. This is probably the most dangerous thing you could do, so make particularly sure you're posting to sites hosted outside of the country if you think that content could be controversial in some way.
+**Faster speeds**
+Lantern Pro limits the number of users on each server to offer you faster speeds.
 
+**Three devices**
+With a Pro account, you can use Lantern on three devices and enjoy the benefits of Lantern on your desktop and mobile devices.
 
+**Better performance**
+With servers distributed globally, Lantern Pro’s dynamic server allocation is constantly looking to connect you to the best performing server ensuring a smooth and uninterrupted connection.
 
-### <a name="no-connections"/> How does Lantern work if I can't reach any users giving access?
+**Unlimited data**
+Lantern Pro provides you with unlimited data to browse the web, stream videos and download content..
 
-To help get the Lantern network started we have set up [[Lantern Cloud Servers]]. These serve as fallbacks to proxy traffic when no other users are available to give access. Our hope is that as the Lantern network grows, there will be enough users giving access that we will need fewer and fewer fallback servers.
+### <a name="work"/> How does Lantern work?
 
-Our other plan is to give people an option to sponsor additional Lantern Cloud Servers dedicated for them and their friends. We also hope to partner with companies that have spare computing capacity and want to help internet freedom by donating servers to the Lantern network.
+With Lantern you get to the Internet the fastest way possible.
 
+When a website is not blocked, Lantern gets you there faster by directing you to that website directly, without going through Lantern servers.
 
-### <a name="compare"/>How does Lantern compare to other tools?
+When a website is blocked, Lantern directs you through its fastest proxy node, to get to the site.
 
-Lanternʼs goal is to give users access while being fast, secure, and easy to use. [Tor](https://www.torproject.org) is one of the most popular tools in this space with a primary focus on anonymity. For those who do not care about being completely anonymous, Lantern provides an alternative with typically faster access. Compared to other tools aimed at access (GoAgent, Freegate, Ultrasurf, Psiphon, Autoproxy) Lanternʼs strength is the ease with which it can be installed and used, as well as its trusted peer-to-peer network architecture designed to scale in the presence of censors. **The use of real-world trust relationships in Lantern also makes it extremely resilient to blocking attempts.**
+### <a name="traffic"/> Can anyone view my traffic when I’m using Lantern?
 
-By default, Lantern runs as a system proxy, which means that browsers on your computer will use it automatically, without your having to change any of their settings. Some other tools only work with one specific browser, or require complex configuration.
+Lantern encrypts all your traffic in transit through our servers to protect your data and privacy.
 
-Another unique aspect in Lanternʼs design is its peer-to-peer architecture, which allows data to come from many computers at once, rather than a single server. Peer-to-peer architectures also allow networks to scale to millions of users at a fraction of the cost of more centralized architectures.
+### <a name="info"/> What user information does Lantern collect?
 
-Recently, the Lantern team has contributed to [uProxy](https://uproxy.org), a new effort sponsored by Google Ideas. While there are similarities between the two, there are also some important differences. For one, Lantern is an independent app that stays running in the background, while uProxy is a browser extension, and currently requires asking a single friend to proxy for you on a per-session basis, so with Lantern you can have many peers give you access at the same time as opposed to just one. Another difference is Lantern allows friends of friends up to 4 degrees away to connect to one another, whereas uProxy only allows direct friends. Finally, to be faster and more blocking resistant, by default Lantern proxies access only to a specific set of sites you configure (see below), whereas uProxy reroutes traffic to all sites through your uProxy peer while you have it enabled.
+Lantern collects diagnostic information when users share feedback and other information for debugging purposes. We also collect usage analytics of our apps and website to offer you a better user experience. The Lantern settings allow you to configure this according to your personal preferences. If you choose to send Lantern diagnostic and usage data, we will not share, sell or lease this data to third parties or use it for any other purpose than making our services better for our users.
 
+### <a name="anonymity"/> Does Lantern give me anonymity online?
 
-### <a name="proxy-list"/> Why does Lantern not proxy every site by default? 
+Lantern is designed to provide you with unfettered access to information online. Lantern is not an anonymity tool, so if you need or would like to be anonymous online, please use Tor. Otherwise, Lantern will give you faster access to blocked sites.
 
-By default, Lantern only provides access to a list of known blocked sites. We do this for a couple of reasons. First, it is always faster to go to a site directly rather than through a proxy regardless of how fast or efficient that proxy is. So sites that arenʼt blocked will be fastest if they are reached directly instead of through Lantern.
+### <a name="Pro"/> What is the difference between Lantern and Lantern Pro?
 
-The second reason is that not proxying access to sites that are known to be unblocked frees up Lantern network resources. Because the Lantern network as a whole doesn't have to carry the burden of providing access to unblocked sites, it can instead use those resources to provide you with better access to blocked sites.
+Lantern Pro is built on the same improved Lantern technology, but is faster, more blocking resistant and has unlimited data.
 
+Faster: Pro allocates less users per server, thereby giving users improved performance. Furthermore, Pro uses different servers than Free. 
 
-###<a name="trust-network"/>How does the trust network work? What happens when I add someone as a Lantern friend?
+Blocking resistant: Lantern Pro is more blocking resistant because Censors can’t identify the servers unless they also have Pro. Also, Lantern Pro employs Smart Servers so if one server is not performing, the user is transferred to another, ensuring steady connection. This allows for improved defense against censor interference with your connection. The Lantern dev team works on a 24 hour schedule to be able to identify blocking techniques by censors and respond quickly to ensure that any users experiencing blocking are online as soon as possible.
 
-Lantern is built on a trust network. This network connects people who trust one another to share internet connections. When you and another user are Lantern friends with one another, you can proxy traffic for one another using Lantern. However, if Lantern proxied only through direct friends, users would often have no proxies available whenever none of their direct friends were online giving access.
+Unlimited Data: Lantern Pro doesn’t limit data usage, so that those that are reliant on a fast unblocked connection can access all their online content and information whenever they need. 
 
-To mitigate this, Lantern users getting access can discover a subset of the users giving access up to 4 degrees away from them in the trust network. So for instance, if you use Lantern to get access, your brother’s partner’s mother’s friend could end up proxying your Lantern traffic. If this person is a censor, she could block or analyze your traffic. On the other hand, if you use Lantern to read or post something private or sensitive, it will look as though this traffic is coming from her computer. Because of this, everyone running Lantern should only friend people they trust, and **only use Lantern to proxy traffic that is not private or sensitive**.
+To switch from the free version to Lantern Pro, just download Lantern and click on the upgrade button within the interface.
 
-By only adding people you trust, you protect not only yourself, but also your friends, their friends, their friendsʼ friends, and so on. And by allowing users to discover a subset of users farther away from them in the trust network, Lantern increases available proxies while maintaining blocking resistance.
+### <a name="pay"/> Why do I have to pay for Lantern Pro?
 
-In any scenario, however, **you have to explicitly approve each user who will proxy access for you**. You are always in control. Lantern will never send your traffic through any peer, regardless of how far away they are in the trust network, without your explicit approval.
+The payment feature makes Lantern more blocking resistant because censors cannot infiltrate or block Lantern Pro without paying, which gives you, the user, more stability. We’ve offered Lantern Pro at a competitive price to help us stay around to continue to provide the fastest and most blocking resistant way to get you online.
 
+### <a name="cost"/> How much does Lantern Pro cost?
 
-### <a name="howto"/> How do I download Lantern?
+You can purchase one year of Pro for $27, or two years of Pro for $48. We accept Alipay and the following credit cards: Visa, MasterCard, American Express, JCB, Discover, and Diners Club.
 
-You can download the latest version of Lantern from our website, [here](https://getlantern.org).
+### <a name="free"/> Can I get Lantern Pro for free?
 
+Every user gets a unique referral code that can be shared with friends. If a friend signs up for the 2 year plan using your code, you each get 3 additional months of pro for free, the one year plan gets you each 1 month free. Start inviting!
 
-### <a name="know"/> I live in an uncensored region and don't know anyone in a censored region. Can I still help?
+### <a name="work"/> How does Lantern work?
 
-Definitely! People in censored regions can still learn about you through your friends. So while you donʼt know anyone directly living in censored regions, your friends might, and the odds are even better that their friends might (and so on). If you keep Lantern running and adding the people you trust, eventually youʼll be connected with users who need access. **Thatʼs why itʼs really important to invite your friends to Lantern**. It maximizes the likelihood that your social network will reach into censored regions so you can help.
+As Lantern users continue to grow, costs of maintaining it increase significantly each month. In order to stick around and keep building and innovating for our users, we need to support our operations by charging a small fee.
 
-### <a name="gmail"/>Is a Gmail account required to use Lantern?
-Yes. Lantern requires a Gmail or Google Apps e-mail address. For details, see [Why Does Lantern Require a Google Login?](https://github.com/getlantern/lantern/wiki/%5Bdevelopers%5D-Questions-and-Answers#-why-does-lantern-require-a-google-login-what-happens-with-the-generated-oauth-tokens).
+To keep our free version running, we implemented a bandwidth limitation of 800 MB/ month. When the bandwidth limit is reached, the connection is slowed down and Free users are prompted to upgrade to Lantern Pro.
 
-### <a name="whattodo"/> OK, I've installed Lantern. Now what?
+### <a name="limit"/> Does Lantern have a data bandwidth limit?
 
-For users in uncensored regions, there are two basic things you can do once youʼve installed Lantern:
+As Lantern users continue to grow, costs of maintaining it increase significantly each month. In order to stick around and keep building and innovating for our users, we need to support our operations by charging a small fee.
 
-1. **Run Lantern as much as possible.**
-1. **Add more users you trust as Lantern friends.**
+To keep our free version running, we implemented a bandwidth limitation of 800 MB/ month.. When the bandwidth limit is reached, the connection is slowed down and Free users are prompted to upgrade to Lantern Pro.
 
-Whenever you run Lantern, you create a new access point users in censored regions can use to access the open Internet. Remember, though, that only people in your Lantern network will be able to connect to you. Thatʼs why the second step is critical. The larger your Lantern network, the higher the odds youʼll provide access to users who need it. **So please invite as many trusted contacts as you can!**
+### <a name="trust"/> Can I trust Lantern?
 
-### <a name="upgrade"/>How do I upgrade to a newer version of Lantern?
+Lantern is open, anyone can check our source code to see how everything works and make an informed decision. We welcome experts to audit our system and would appreciate any feedback (security@getlantern.org).
 
-Please see [Upgrading to a New Version of Lantern](https://github.com/getlantern/lantern/wiki/Upgrading-to-a-New-Version-of-Lantern).
+### <a name="working"/> How do I know if Lantern is working?
 
-### <a name="hackers"/> Will Lantern make my computer vulnerable to hackers?
+Once you download and install Lantern, the Lantern icon will appear in the system tray on the lower right of your screen on Windows and in the menu bar at the top of your screen on OSX. As long as the icon is is there, it means Lantern is running and that you can access blocked sites in any browser automatically. If you ever wish to stop Lantern, you can do so in the menu that appears when you click on the Lantern icon in the system tray or menu bar.
 
-Lantern takes a number of precautions to make sure users are safe. First, Lantern does not allow anyone it connects you to to read the contents of your computer. It simply allows you to share Internet connections. The data passing between you is encrypted so that no intermediaries (e.g. your government or Internet service provider or theirs) can read it. Lantern also requires mutual authentication for all connections, which means that Lantern will only allow users to connect to you that it can verify are in your Lantern network, and not just anyone.
+### <a name="questions"/> Where do I go if I have more questions?
 
+If you have more questions, please connect with us on [Facebook](https://www.facebook.com/getlantern) or visit our [User Forum](https://groups.google.com/forum/#!forum/lantern-users-en).
 
-### <a name="is-lantern-free"/> Is Lantern free? Will running it cost me anything?
-
-Lantern is free as in money and as in freedom: free to use, modify, and redistribute in accordance with its [license](https://raw.github.com/getlantern/lantern/master/LICENSE).
-
-If your Internet connection is limited, then giving access through Lantern will count against your limit. We recommend using Lantern with unlimited Internet connections.
-
-
-### <a name="contributing"/> How can I contribute?
-
-Please see [[Getting Involved|Get-Involved]].
-
-### <a name="notworking"/> Lantern's not working for me. What's up?
-
-There is a known incompatibility between Lantern and Proxy Switchy. If you have Proxy Switchy installed, you can temporarily disable it to use Lantern.
-
-
-### <a name="more"/> I have more questions, where do I go?
-
-If you have more technical questions, please see the [Developers Q&A](https://github.com/getlantern/lantern/wiki/%5Bdevelopers%5D-Questions-and-Answers) page. Also feel free to post to the [user forums](https://groups.google.com/group/lantern-users-en) or the [develepors forum](https://groups.google.com/group/lantern-devel).
+If you have more technical questions, please see the [Developers Q&A](https://github.com/getlantern/lantern/wiki/%5Bdevelopers%5D-Questions-and-Answers) section of our developers forum.
