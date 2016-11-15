@@ -1,4 +1,4 @@
-### Downloading Lantern
+### Download Lantern
 
 [Android](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer-beta.apk)<br>
 [Windows XP SP 3 and above](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer-beta.exe)<br>
