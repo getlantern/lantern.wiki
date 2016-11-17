@@ -10,8 +10,6 @@ To get started with Lantern Download the latest version:
 
 If you're looking for help, please visit our [user forum](https://groups.google.com/forum/#!forum/lantern-users-en)
 
-Or if you've already got it installed jump straight to [[Setup]], or if you've got it all configured but aren't sure what to do next see [[Using Lantern]].
-
-For common questions see [[Questions and Answers]]. We'll be expanding it as we get more questions on the forum. You also may be interested in how Lantern approaches [[Privacy]].
+For common questions go to our [FAQ Page](https://getlantern.org/faq/index.html)
 
 Thanks for checking out Lantern. The documentation is a work in progress, so if we leave anything out just ask! And if you're interested in helping us make Lantern better there are lots of ways, see [[Get Involved]].
