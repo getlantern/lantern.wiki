@@ -3,7 +3,7 @@
 
 [Windows XP SP3 and above | Windows 版本(要求XP SP3以上)](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer-beta.exe) • [Alternate Link | 备用地址](https://s3.amazonaws.com/lantern/lantern-installer-beta.exe)
 
-[Mac OSX 64-bit | macOS (10.7及以上)](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer-beta.dmg) • [Alternate Link | 备用地址](https://s3.amazonaws.com/lantern/lantern-installer-beta.dmg)
+[Mac OSX 10.8 and above | macOS (10.7及以上)](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer-beta.dmg) • [Alternate Link | 备用地址](https://s3.amazonaws.com/lantern/lantern-installer-beta.dmg)
 
 [32-bit Ubuntu 14.04 and above | Ubuntu 14.04 32位](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer-beta-32-bit.deb)
 
