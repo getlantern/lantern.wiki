@@ -1,11 +1,3 @@
-##  **Download the latest Lantern version** 
-## **在这里你可以下载到最新版Lantern!**
-
-_Currently there is no Lantern iOS version, the Lantern Apps on the App Store are fake, please do not download them.<br>_
-_目前蓝灯并没有iOS版本，所以App Store上的蓝灯均为假冒_
-
-![Lantern Image](https://lh3.googleusercontent.com/xkyxJ3xAWyqCKV913R9GlLBNNOzQS4XXvZozbS-8_6IWeyQmH_djGIzSb_DkDft_7A=w300-rw)
-
 [Android devices 4.1 or later | 安卓版(要求4.1以上)](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer-beta.apk) • [Alternate Link | 备用地址](https://s3.amazonaws.com/lantern/lantern-installer-beta.apk) • [Download on Google Play | Google Play下载](https://play.google.com/store/apps/details?id=org.getlantern.lantern)
 
 [Windows XP SP3 and above | Windows 版本(要求XP SP3以上)](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer-beta.exe) • [Alternate Link | 备用地址](https://s3.amazonaws.com/lantern/lantern-installer-beta.exe)
@@ -16,7 +8,12 @@ _目前蓝灯并没有iOS版本，所以App Store上的蓝灯均为假冒_
 
 [64-bit Ubuntu 14.04 and above | Ubuntu 14.04 64位](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer-beta-64-bit.deb)
 
+_Currently there is no Lantern iOS version, the Lantern Apps on the App Store are fake, please do not download them.<br>_
+_目前蓝灯并没有iOS版本，所以App Store上的蓝灯均为假冒_
+
 Please choose a language for more info:
 
 - [English](wiki/Welcome)
 - [中文](https://github.com/getlantern/forum/issues/833)
+
+![Lantern Image](https://lh3.googleusercontent.com/xkyxJ3xAWyqCKV913R9GlLBNNOzQS4XXvZozbS-8_6IWeyQmH_djGIzSb_DkDft_7A=w300-rw)
