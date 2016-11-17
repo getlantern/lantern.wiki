@@ -1,3 +1,4 @@
+### Download:
 [Android devices 4.1 or later | 安卓版(要求4.1以上)](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer-beta.apk) • [Alternate Link | 备用地址](https://s3.amazonaws.com/lantern/lantern-installer-beta.apk) • [Download on Google Play | Google Play下载](https://play.google.com/store/apps/details?id=org.getlantern.lantern)
 
 [Windows XP SP3 and above | Windows 版本(要求XP SP3以上)](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer-beta.exe) • [Alternate Link | 备用地址](https://s3.amazonaws.com/lantern/lantern-installer-beta.exe)
@@ -11,7 +12,7 @@
 _Currently there is no Lantern iOS version, the Lantern Apps on the App Store are fake, please do not download them.<br>_
 _目前蓝灯并没有iOS版本，所以App Store上的蓝灯均为假冒_
 
-Please choose a language for more info:
+### **Please choose a language for more info:**
 
 - [English](wiki/Welcome)
 - [中文](https://github.com/getlantern/forum/issues/833)
