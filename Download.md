@@ -15,6 +15,6 @@ _目前蓝灯并没有iOS版本，所以App Store上的蓝灯均为假冒_
 
 ### **Please choose a language for more info:**
 
-| [English](wiki/Welcome) | [中文](https://github.com/getlantern/forum/issues/833) | [فارسی](https://groups.google.com/forum/#!forum/lantern-users-fa) | [français](https://groups.google.com/forum/#!forum/lantern-users-fr) |
+| [English](https://github.com/getlantern/lantern/wiki/welcome) | [中文](https://github.com/getlantern/forum/issues/833) | [فارسی](https://groups.google.com/forum/#!forum/lantern-users-fa) | [français](https://groups.google.com/forum/#!forum/lantern-users-fr) |
 
 ![Lantern Image](https://lh3.googleusercontent.com/xkyxJ3xAWyqCKV913R9GlLBNNOzQS4XXvZozbS-8_6IWeyQmH_djGIzSb_DkDft_7A=w300-rw)
