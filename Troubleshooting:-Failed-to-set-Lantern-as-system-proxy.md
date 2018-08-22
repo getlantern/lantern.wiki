@@ -6,6 +6,6 @@ Make sure you can change system proxy from Settings (or Control Panel on earlier
 
 ![image](https://user-images.githubusercontent.com/22091642/42865616-1043ad20-8a1f-11e8-8650-492266d3b474.png)
 
-For those using 3rd party proxy switching tool, e.g., Proxy SwitchySharp or or SwitchyOmega, please uncheck "Manage System Proxy" to stop Lantern from alerting.
+For those who use 3rd party proxy switching tool, e.g., Proxy SwitchySharp or SwitchyOmega, please uncheck "Manage System Proxy" to stop Lantern from alerting.
 
 ![image](https://user-images.githubusercontent.com/22091642/44437559-984df980-a56f-11e8-84cf-6e6e5d96d28f.png)
