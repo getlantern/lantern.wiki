@@ -2,13 +2,13 @@
 
 **自行解决问题通常只需要几十分钟,管理员调查解决问题需要几天至几周。以下是问题自助解决方案，可以自行解决95%以上的问题。** 
 
-1. 卸载蓝灯，然后删除整个文件夹`c:\Users<用户名>\AppData\Roaming\Lantern`后，安装[最新版](https://github.com/getlantern/download)
+1. 卸载蓝灯，然后删除整个文件夹`c:\Users<用户名>\AppData\Roaming\Lantern`后，安装[最新版](https://github.com/getlantern/lantern)
 
 2. 请使用管理员权限**安装和启动**。
 
 3. Windows防火墙配置错误: 请把Windows防火墙关闭再重新打开，或者一直保持关闭。
 
-4. 系统配置错乱: 创建一个新的Windows用户后，在这个新Windows用户下安装[蓝灯最新版](https://github.com/getlantern/download)。控制面板-用户账户-管理账户-在电脑配置中添加新用户-将其他人添加到这台电脑。
+4. 系统配置错乱: 创建一个新的Windows用户后，在这个新Windows用户下安装[蓝灯最新版](https://github.com/getlantern/lantern)。控制面板-用户账户-管理账户-在电脑配置中添加新用户-将其他人添加到这台电脑。
 
 5. 蓝灯没有成功设置系统代理: 请打开蓝灯-设置-高级设置-管理系统代理-打勾。
 Windows系统，请打开控制面板的Internet选项->连接->局域网设置->代理。手工把代理设成地址127.0.0.1，端口***。端口每个用户都不同，具体请见蓝灯-设置-高级设置里面显示的HTTP代理服务器端口。
@@ -24,7 +24,7 @@ Mac系统，请打开Safari-偏好设置-高级-更改设置（“代理”旁�
 
 10. 系统代理被篡改: 打开注册表编辑器，找到HKEY_CURRENT_USER/Software/Microsoft/Windows/CurrentVersion/Internet Settings 分支，把它下面以 Proxy 打头的键值对（如ProxyEnable，ProxyOverride，有的是ProxyServer）改名或全部删除。
 
-11. 将Lantern更新到最新版本，重启Lantern更新或到https://github.com/getlantern/download 下载手动更新。
+11. 将Lantern更新到最新版本，重启Lantern更新或到https://github.com/getlantern/lantern 下载手动更新。
 
 12. Lantern续费后时间没更新：重启Lantern即可。
 
