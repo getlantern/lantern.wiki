@@ -1,22 +1,22 @@
 Lantern iOS is only available in non-China App Store. To download Lantern from the App Store, please login with a HK or  US Apple ID. To use a Overseas Apple ID, you can try below:
 
 Lantern iOS仅在非中国应用市场发布，请使用海外苹果账号访问应用市场下载蓝灯。您可以通过如下方式获得海外苹果账号：
-1. Register a HK or US ID, see tutorial here；自行注册香港或美区苹果账号，详见教程
+1. Register a HK or US ID, see tutorial [here](https://support.apple.com/en-us/HT204034)；自行注册香港或美区苹果账号，详见[教程](https://support.apple.com/zh-hk/HT204316)
 1. Go to Taobao to search for " Apple ID " and buy one；淘宝搜索购买“苹果账号”
 1. Use below temporary ID: 使用如下临时账号
 
-xma37k8@icloud.com |
-uj4dvt0@icloud.com |
-xjamc96@icloud.com |
-d8u217n@icloud.com |
-f3uz3z1@icloud.com |
-o88937e@icloud.com |
-d4r6j78@icloud.com |
-ev4e595@icloud.com |
-er683ag@icloud.com |
-wwrld02@icloud.com |
-qw4zwnj@icloud.com |
- my2k79z@icloud.com |
+`xma37k8@icloud.com` |
+`uj4dvt0@icloud.com` |
+`xjamc96@icloud.com` |
+`d8u217n@icloud.com` |
+`f3uz3z1@icloud.com` |
+`o88937e@icloud.com` |
+`d4r6j78@icloud.com` |
+`ev4e595@icloud.com` |
+`er683ag@icloud.com` |
+`wwrld02@icloud.com` |
+`qw4zwnj@icloud.com` |
+`my2k79z@icloud.com` |
 Password 密码：Ee778877
 
 **In order to prevent the disclosure of your phone information, please be sure not to use the Apple ID below to log on to iCloud. After using the Apple ID to download the App, please sign out in a timely manner. Since Lantern will need to update the App  from time to time, please visit here to check the most recent version, and log into HK or US Apple account to download an updated version.**
@@ -27,14 +27,14 @@ Password 密码：Ee778877
 
 1. Go to App Store > tap your account on the upper right corner. 前往苹果“应用商店”>点击右上角“[您的账号]”。
 1. Scroll down to the buttom and tap Sign Out. 向下滚动到最后，然后轻点“退出登录”。
-![image5](https://user-images.githubusercontent.com/22091642/73587603-fffdb900-4472-11ea-9240-6a943e7f2d7d.png)
+    ![image5](https://user-images.githubusercontent.com/22091642/73587603-fffdb900-4472-11ea-9240-6a943e7f2d7d.png)
 
 1. Log in with a HK or US Apple ID, you can use your own ID or the  one we provided in the first page. 使用香港或美区账号登录，可以使用自己的，也可以使用首页提供的账号。
-![image3](https://user-images.githubusercontent.com/22091642/73587601-ff652280-4472-11ea-90a9-e0544b19056c.png)
+    ![image3](https://user-images.githubusercontent.com/22091642/73587601-ff652280-4472-11ea-90a9-e0544b19056c.png)
 
 1. Click [here](https://apps.apple.com/app/id1457872372) to get Lantern, or search for "Innovate Labs" in the App Store 点击[这里](https://apps.apple.com/app/id1457872372?l=zh_cn)直达蓝灯下载，或在App Store搜索“Innovate Labs”
 
-![image4](https://user-images.githubusercontent.com/22091642/73587602-fffdb900-4472-11ea-9a0a-f6572f7c11c7.png)
+    ![image4](https://user-images.githubusercontent.com/22091642/73587602-fffdb900-4472-11ea-9a0a-f6572f7c11c7.png)
 
 1. To protect your privacy, log out the temporary Apple ID once you completed the Lantern installation. 为了保护您的隐私，蓝灯安装完毕后，请及时退出临时Apple ID
 
