@@ -55,10 +55,10 @@ Password 密码：Ee778877
 
 1.绑定专业版账号，请点击蓝灯页面左下角“设置”，语言选择中文，并查看“技术支持码”
 
-    ![image7](https://user-images.githubusercontent.com/22091642/73587605-00964f80-4473-11ea-9854-c36c6cf53efa.png)
+![image7](https://user-images.githubusercontent.com/22091642/73587605-00964f80-4473-11ea-9854-c36c6cf53efa.png)
 
-1.将“技术支持码”输入到已有的专业版设备，如电脑或安卓设备
+2.将“技术支持码”输入到已有的专业版设备，如电脑或安卓设备
 
-    ![image1](https://user-images.githubusercontent.com/22091642/73587581-aeedc500-4472-11ea-9086-7632753855fb.png)     ![image8](https://user-images.githubusercontent.com/22091642/73587606-00964f80-4473-11ea-9615-6b1014ca2850.png)
+![image1](https://user-images.githubusercontent.com/22091642/73587581-aeedc500-4472-11ea-9086-7632753855fb.png)     ![image8](https://user-images.githubusercontent.com/22091642/73587606-00964f80-4473-11ea-9615-6b1014ca2850.png)
 
-2. 等几分钟后，请到已有的专业版设备（电脑或安卓设备）—>账户管理—>是否有iOS设备，如果有表明授权成功，如果没有，请重复步骤3-4重新绑定。
+3. 等几分钟后，请到已有的专业版设备（电脑或安卓设备）—>账户管理—>是否有iOS设备，如果有表明授权成功，如果没有，请重复步骤3-4重新绑定。
