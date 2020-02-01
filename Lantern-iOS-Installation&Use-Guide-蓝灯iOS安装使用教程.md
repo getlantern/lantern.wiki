@@ -20,9 +20,9 @@ Lantern iOS仅在非中国应用市场发布，请使用海外苹果账号访问
 
 Password 密码：Ee778877
 
-**In order to prevent the disclosure of your phone information, please be sure not to use the Apple ID below to log on to iCloud. After using the Apple ID to download the App, please sign out in a timely manner. Since Lantern will need to update the App  from time to time, please visit here to check the most recent version, and log into HK or US Apple account to download an updated version.**
+**In order to prevent the disclosure of your phone information, please be sure not to use the Apple ID below to log on to iCloud. After using the Apple ID to download the App, please sign out in a timely manner. Since Lantern will need to update the App  from time to time, please visit [here](https://github.com/getlantern/lantern) to check the most recent version, and log into HK or US Apple account to download an updated version.**
 
-**为了保护您的手机信息，请注意不要用如下账号登陆您的iCloud.使用如下账号下载蓝灯完毕后，请及时退出账号。由于蓝灯会不时更新应用，请随时到这里检查最新版本号，必要时重新登陆香港/美区账号下载更新版本。**
+**为了保护您的手机信息，请注意不要用如下账号登陆您的iCloud.使用如下账号下载蓝灯完毕后，请及时退出账号。由于蓝灯会不时更新应用，请随时到[这里](https://github.com/getlantern/lantern)检查最新版本号，必要时重新登陆香港/美区账号下载更新版本。**
 
 # How to install Lantern 如何安装蓝灯
 
