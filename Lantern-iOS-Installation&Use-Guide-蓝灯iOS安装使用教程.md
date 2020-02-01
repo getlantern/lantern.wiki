@@ -17,6 +17,7 @@ Lantern iOS仅在非中国应用市场发布，请使用海外苹果账号访问
 `wwrld02@icloud.com` |
 `qw4zwnj@icloud.com` |
 `my2k79z@icloud.com` |
+
 Password 密码：Ee778877
 
 **In order to prevent the disclosure of your phone information, please be sure not to use the Apple ID below to log on to iCloud. After using the Apple ID to download the App, please sign out in a timely manner. Since Lantern will need to update the App  from time to time, please visit here to check the most recent version, and log into HK or US Apple account to download an updated version.**
