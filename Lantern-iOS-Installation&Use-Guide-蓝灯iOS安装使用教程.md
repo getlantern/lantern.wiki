@@ -3,7 +3,7 @@ Lantern iOS is only available in non-China App Store. To download Lantern from t
 Lantern iOS仅在非中国应用市场发布，请使用海外苹果账号访问应用市场下载蓝灯。您可以通过如下方式获得海外苹果账号：
 1. Register a HK or US ID, see tutorial here；自行注册香港或美区苹果账号，详见教程
 1. Go to Taobao to search for " Apple ID " and buy one；淘宝搜索购买“苹果账号”
-1. Use below temporary ID: 使用如下临时账号，
+1. Use below temporary ID: 使用如下临时账号
 
 xma37k8@icloud.com |
 uj4dvt0@icloud.com |
