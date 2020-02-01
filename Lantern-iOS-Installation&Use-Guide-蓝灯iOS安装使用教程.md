@@ -32,10 +32,11 @@ Password 密码：Ee778877
 1. Log in with a HK or US Apple ID, you can use your own ID or the  one we provided in the first page. 使用香港或美区账号登录，可以使用自己的，也可以使用首页提供的账号。
 ![image3](https://user-images.githubusercontent.com/22091642/73587601-ff652280-4472-11ea-90a9-e0544b19056c.png)
 
-1. Click https://apps.apple.com/app/id1457872372 to get Lantern, or search for “Innovate Labs” in the App Store 点击https://apps.apple.com/app/id1457872372 直达蓝灯下载，或在App Store搜索“Innovate Labs”
+1. Click [here](https://apps.apple.com/app/id1457872372) to get Lantern, or search for "Innovate Labs" in the App Store 点击[这里](https://apps.apple.com/app/id1457872372?l=zh_cn)直达蓝灯下载，或在App Store搜索“Innovate Labs”
+
 ![image4](https://user-images.githubusercontent.com/22091642/73587602-fffdb900-4472-11ea-9a0a-f6572f7c11c7.png)
 
-1. To protect your privacy, log out the temporary Apple ID once you completed the Lantern installation.为了保护您的隐私，蓝灯安装完毕后，请及时退出临时Apple ID
+1. To protect your privacy, log out the temporary Apple ID once you completed the Lantern installation. 为了保护您的隐私，蓝灯安装完毕后，请及时退出临时Apple ID
 
 
 ## How to use Lantern 如何使用蓝灯
