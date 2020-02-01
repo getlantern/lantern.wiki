@@ -38,13 +38,13 @@ Password 密码：Ee778877
 
 ## How to use Lantern 如何使用蓝灯
 
-Once installed the Lantern, flip on the button to open the app 安装蓝灯后，点击开关打开应用
-![image2](https://user-images.githubusercontent.com/22091642/73587595-df356380-4472-11ea-984f-c6047dd67e64.png)
+1. Once installed the Lantern, flip on the button to open the app 安装蓝灯后，点击开关打开应用
+    ![image2](https://user-images.githubusercontent.com/22091642/73587595-df356380-4472-11ea-984f-c6047dd67e64.png)
 
-Tap “Allow” configuration pup up and authorize VPN settings. In a few minutes, you should be able to use the app. 
+1. Tap “Allow” configuration pup up and authorize VPN settings. In a few minutes, you should be able to use the app. 
 蓝灯跳出配置弹框，选择“允许”并授权VPN设置。几分钟之后应该就能使用蓝灯了。
 
-![image6](https://user-images.githubusercontent.com/22091642/73587604-fffdb900-4472-11ea-94d1-417c9e7ae8dd.png)
+    ![image6](https://user-images.githubusercontent.com/22091642/73587604-fffdb900-4472-11ea-94d1-417c9e7ae8dd.png)
 
 
 ## How to link to a Pro account 如何关联专业版账户
