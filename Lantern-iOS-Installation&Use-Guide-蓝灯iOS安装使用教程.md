@@ -52,12 +52,11 @@ Password 密码：Ee778877
 1. To link to a Pro device, go to the Lantern “Settings” on the bottom left corner, choose Chinese and see “Custom support code” 绑定专业版账号，请点击蓝灯页面左下角“设置”，语言选择中文，并查看“技术支持码”
 
     ![image7](https://user-images.githubusercontent.com/22091642/73587605-00964f80-4473-11ea-9854-c36c6cf53efa.png)
-    ![image1](https://user-images.githubusercontent.com/22091642/73587581-aeedc500-4472-11ea-9086-7632753855fb.png)
 
 1. Input the “Custom support code” in an existing Pro device 
 将“技术支持码”输入到已有的专业版设备，如电脑或安卓设备
 
-    ![image8](https://user-images.githubusercontent.com/22091642/73587606-00964f80-4473-11ea-9615-6b1014ca2850.png)
+    ![image1](https://user-images.githubusercontent.com/22091642/73587581-aeedc500-4472-11ea-9086-7632753855fb.png)     ![image8](https://user-images.githubusercontent.com/22091642/73587606-00964f80-4473-11ea-9615-6b1014ca2850.png)
 
 1. To check if you have successfully linked your iOS device to a Pro account, wait for a few minutes and go to Account  Management from your Pro desktop device。If you cannot see any iOS device, please repeat step 3-4 to link the iOS device again.
 等几分钟后，请到已有的专业版设备（电脑或安卓设备）—>账户管理—>是否有iOS设备，如果有表明授权成功，如果没有，请重复步骤3-4重新绑定。
