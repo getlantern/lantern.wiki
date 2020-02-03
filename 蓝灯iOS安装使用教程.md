@@ -30,7 +30,7 @@ Password 密码：Ee778877
 3.  使用香港或美区账号登录，可以使用自己的，也可以使用首页提供的账号。
 ![image](https://user-images.githubusercontent.com/33254750/73621921-f193d680-4605-11ea-9cc3-90fa771bdbe4.png)
 
-4. 点击[这里](https://apps.apple.com/app/id1457872372?l=zh_cn)直达蓝灯下载，或在App Store搜索“蓝灯”
+4. 点击[这里直达蓝灯下载](https://apps.apple.com/app/id1457872372?l=zh_cn)，或在App Store搜索“蓝灯”, "Lantern"
 ![image](https://user-images.githubusercontent.com/33254750/73621949-07a19700-4606-11ea-9b76-9b80169a4091.png)
 
 5. 为了保护您的隐私，蓝灯安装完毕后，请及时退出临时Apple ID
