@@ -7,22 +7,29 @@ Lantern iOS 仅在非中国应用市场发布，请使用海外苹果账号访�
 1. 自行注册香港或美区苹果账号，详见[教程](https://support.apple.com/zh-hk/HT204316)
 2. 淘宝搜索购买“苹果账号”
 3. 使用如下临时账号
-
-`xma37k8@icloud.com` |
-`uj4dvt0@icloud.com` |
-`xjamc96@icloud.com` |
-`d8u217n@icloud.com` |
-`f3uz3z1@icloud.com` |
-`o88937e@icloud.com` |
-`d4r6j78@icloud.com` |
-`ev4e595@icloud.com` |
-`er683ag@icloud.com` |
-`wwrld02@icloud.com` |
-`qw4zwnj@icloud.com` |
-`my2k79z@icloud.com` |
-
-Password 密码：Ee778877
-
+Password 密码：Aa112211
+```
+r71ecd09@icloud.com
+o705ee6c@icloud.com
+e263b4cb@icloud.com
+z7c1bcff@icloud.com
+kpy38615@icloud.com
+i364881b@icloud.com
+jcy88132@icloud.com
+qzs89819@icloud.com
+m6e19cde@icloud.com
+cw253790@icloud.com
+hsw95774@icloud.com
+be5e4fd0@icloud.com
+tedd11d7@icloud.com
+lsm62656@icloud.com
+dgc59208@icloud.com
+gcfcd2e0@icloud.com
+m6526973@icloud.com
+uff8dbc1@icloud.com
+qb781f32@icloud.com
+ywj68542@icloud.com
+```
 
 **为了保护您的手机信息，请注意不要用如下账号登陆您的iCloud。使用如下账号下载蓝灯完毕后，请及时退出账号。** 由于蓝灯会不时更新应用，请随时到[这里](https://github.com/getlantern/lantern)检查最新版本号，必要时重新登陆香港/美区账号下载更新版本。
 
