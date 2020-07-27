@@ -4,7 +4,7 @@ Lantern iOS 仅在非中国应用市场发布，请使用海外苹果账号访�
 
 您可以通过如下方式获得海外苹果账号：
 
-1. 自行注册香港或美区苹果账号，详见[教程](https://support.apple.com/zh-hk/HT204316)
+1. 自行注册美区苹果账号，详见[教程](https://support.apple.com/zh-hk/HT204316)
 2. 淘宝搜索购买“苹果账号”
 3. 使用如下临时账号
 Password 密码：Aa112211
