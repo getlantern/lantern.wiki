@@ -32,7 +32,7 @@ qb781f32@icloud.com
 ywj68542@icloud.com
 ```
 
-**为了保护您的手机信息，请注意不要用如下账号登陆您的iCloud。使用如下账号下载蓝灯完毕后，请及时退出账号。** 由于蓝灯会不时更新应用，请随时到[这里](https://github.com/getlantern/lantern)检查最新版本号，必要时重新登陆香港/美区账号下载更新版本。
+**为了保护您的手机信息，请注意不要用如下账号登陆您的iCloud。使用如下账号下载蓝灯完毕后，请及时退出账号。** 由于蓝灯会不时更新应用，请随时到[这里](https://github.com/getlantern/lantern)检查最新版本号，必要时重新登陆美区账号下载更新版本。
 
 # 如何安装蓝灯
 
@@ -40,7 +40,7 @@ ywj68542@icloud.com
 2.  向下滚动到最后，然后轻点“退出登录”。 
 ![1.png](https://bitbucket.org/repo/BkjLMgX/images/3430206530-1.png)
 
-3.  使用香港或美区账号登录，可以使用自己的，也可以使用首页提供的账号。
+3.  使用美区账号登录，优先使用自己的，也可以使用首页提供的备用账号。
 ![2.png](https://bitbucket.org/repo/BkjLMgX/images/2405774673-2.png)
 
 4. 点击[这里直达蓝灯下载](https://apps.apple.com/app/id1457872372?l=zh_cn)，或在App Store搜索“蓝灯”, "Lantern"
