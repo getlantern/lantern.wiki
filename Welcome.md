@@ -8,6 +8,5 @@ To get started with Lantern Download the latest version:
 [Ubuntu 14.04 32 bit](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer-beta-32-bit.deb)<br>
 [Ubuntu 14.04 64 bit](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer-beta-64-bit.deb)<br>
 
-If you're looking for help, please visit our [user forum](https://groups.google.com/forum/#!forum/lantern-users-en)
 
 For common questions go to our [FAQ Page](https://getlantern.org/faq/index.html)
